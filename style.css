@@ -1,0 +1,31 @@
+* {
+   /* height: 100%;
+    width: 100%; */
+    box-sizing: border-box;
+    font-family: royalblue;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#bulb {
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    background-color: white;
+    border: 3px, solid , black;
+}
+
+button {
+    height: 40px;
+    width: 50px;
+    margin: 80px;
+    font-size: 20px;
+}
+
+h1 {
+    font-size: 35px;
+    font-weight: 500;
+}
